@@ -5,7 +5,7 @@ I enjoy bridging low-level embedded systems with full-stack software and self-ho
 
 -  **Looking for:** a **3–4 month technical internship abroad** starting **June 2027** (Embedded / IoT, Software Engineering, or Research Lab)
 -  **Recent focus:** C++ & FreeRTOS on Raspberry Pi Pico, Zigbee/IoT tooling (`ChaosEdge`), TypeScript/React/Node.js apps, and self-hosted Docker infrastructure
--  **Portfolio:** [timote-godard.github.io](https://timote-godard.github.io/) · **LinkedIn:** [Timoté Godard](https://www.linkedin.com/in/timote-godard/) · **Contact:** `timote.godard@laposte.net`
+-  **Portfolio:** [timote-godard.github.io](https://timote-godard.github.io/) · **LinkedIn:** [Timoté Godard](https://www.linkedin.com/in/timote-godard/) · **Contact:** `timote.godard@gmail.net`
 
 ---
 
